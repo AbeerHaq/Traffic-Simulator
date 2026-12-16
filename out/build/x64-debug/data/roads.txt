@@ -1,0 +1,31 @@
+NODES 12
+Sector_A 90 110
+Market 290 90
+City_Hall 500 110
+Stadium 780 100
+Old_Town 120 300
+Central 330 290
+Bridge 570 300
+Mall 790 310
+Station 100 500
+Park 320 490
+City_Hospital 560 500
+University 790 510
+ROADS 17
+Sector_A Market 2 4 side open normal
+Market City_Hall 2.2 3.5 main open normal
+City_Hall Stadium 3 4 main open event
+Sector_A Old_Town 2.5 4 side open normal
+Market Central 2 3 main open normal
+City_Hall Bridge 2.1 3 main open normal
+Stadium Mall 2.2 4 side open event
+Old_Town Central 2.4 4 side open normal
+Central Bridge 2.3 3 main open normal
+Bridge Mall 2.2 3 main open normal
+Old_Town Station 2.6 5 side open normal
+Central Park 2.2 4 side open normal
+Bridge City_Hospital 2.4 3 main open normal
+Mall University 2.3 3 main open normal
+Station Park 2.2 4 side open normal
+Park City_Hospital 2.3 4 side open normal
+City_Hospital University 2.3 4 side open normal

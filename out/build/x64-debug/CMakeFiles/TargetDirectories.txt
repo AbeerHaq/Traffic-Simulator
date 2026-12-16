@@ -1,0 +1,3 @@
+C:/Users/DELL 5410/Downloads/TrafficSimulator/TrafficSimulator/out/build/x64-debug/CMakeFiles/TrafficSimulator.dir
+C:/Users/DELL 5410/Downloads/TrafficSimulator/TrafficSimulator/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/DELL 5410/Downloads/TrafficSimulator/TrafficSimulator/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
